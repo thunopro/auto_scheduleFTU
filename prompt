@@ -1,0 +1,5 @@
+bạn chỉnh scheduler đó theo kiểu backtrack ra một đáp án thỏa mãn thì bạn phải thêm một hàm đánh giá độ tốt của đáp án đó
+
+rồi chọn ra kết quả tốt nhất
+
+- score phụ thuộc vào chọn các môn phải liên tiếp ý , không có ca nào ngăn cách giữa 2 ca

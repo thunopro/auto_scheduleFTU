@@ -1,38 +1,285 @@
-.App {
-  text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+/* =========================================
+   1. CẤU HÌNH CHUNG & BACKGROUND
+   ========================================= */
+body {
+  margin: 0; 
+  padding: 0; 
+  font-family: 'Nunito', sans-serif; 
+  min-height: 100vh; 
+  color: #333;
+  /* Ảnh nền */
+  background: url('https://images.unsplash.com/photo-1491002052546-bf38f186af56?q=80&w=2083&auto=format&fit=crop') no-repeat center center fixed;
+  background-size: cover; 
+  position: relative;
 }
 
-.App-logo {
-  height: 40vmin;
+/* Lớp phủ tối màu để chữ dễ đọc hơn */
+body::before {
+  content: ''; 
+  position: fixed; 
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.25); 
+  z-index: -1; 
   pointer-events: none;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* =========================================
+   2. HIỆU ỨNG TUYẾT (SNOW)
+   ========================================= */
+.snow-container {
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+  width: 100vw; 
+  height: 100vh; 
+  
+  background-image: url('https://raw.githubusercontent.com/uu-p/css-snow-effect/master/snow1.png'), url('https://raw.githubusercontent.com/uu-p/css-snow-effect/master/snow2.png');
+  animation: snow 20s linear infinite;
+
+  z-index: 9999999; 
+  pointer-events: none; 
+  
+  /* --- THÊM DÒNG NÀY ĐỂ NHÌN THẤY TUYẾT TRÊN NỀN TRẮNG --- */
+  /* Tạo bóng đen nhè nhẹ xung quanh bông tuyết */
+  filter: drop-shadow(0 0 2px rgba(0,0,0,0.8));
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Keyframes cho hiệu ứng rơi (nếu chưa có thì thêm vào) */
+@keyframes snow {
+  0% { background-position: 0 0, 0 0; }
+  100% { background-position: 500px 1000px, 400px 400px; }
+}
+
+/* Fix thêm nếu bạn dùng cả pure-snow.js (thẻ id="snow") */
+#snow {
+    pointer-events: none;
+    z-index: 9999999; 
+}
+
+/* =========================================
+   3. CONTAINER CHÍNH (GLASSMORPHISM)
+   ========================================= */
+.container {
+  position: relative; 
+  z-index: 10; /* Đặt cao lên để nổi lên trên tuyết */
+  max-width: 1250px; 
+  margin: 40px auto; 
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.9); /* Tăng độ đậm lên chút cho đỡ rối mắt khi bảng đỏ hiện ra */
+  backdrop-filter: blur(12px); 
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 25px; 
+  border: 1px solid rgba(255, 255, 255, 0.6); 
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center; 
+  color: #2c3e50; 
+  font-weight: 800; 
+  margin-bottom: 30px;
+  font-size: 2.5rem; 
+  text-transform: uppercase; 
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 0px rgba(255,255,255,0.5);
+}
+
+/* =========================================
+   4. BUTTON & CONTROLS
+   ========================================= */
+.btn-submit {
+  padding: 12px 30px; 
+  background: linear-gradient(to right, #00cec9, #0984e3); 
+  color: white; 
+  border: none;
+  cursor: pointer; 
+  font-size: 18px; 
+  font-weight: 700; 
+  border-radius: 50px;
+  box-shadow: 0 5px 15px rgba(9, 132, 227, 0.4); 
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: block; 
+  margin: 20px auto; /* Cách xa bảng một chút */
+}
+
+.btn-submit:hover { 
+  transform: translateY(-2px); 
+  box-shadow: 0 8px 20px rgba(9, 132, 227, 0.6); 
+}
+
+/* =========================================
+   5. LOGIC HIỂN THỊ TRẠNG THÁI (MỚI THÊM)
+   ========================================= */
+
+/* Wrapper bao quanh bảng thời khóa biểu */
+.timetable-wrapper {
+  position: relative;
+  transition: all 0.3s ease;
+  border-radius: 15px;
+  padding: 15px;
+  background-color: white; /* Nền trắng riêng cho khu vực bảng */
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.05); /* Đổ bóng lõm nhẹ cho đẹp */
+  margin-top: 20px;
+}
+
+/* --- KHI BỊ LỖI (KHÔNG XẾP ĐƯỢC LỊCH) --- */
+.timetable-wrapper.error {
+  background-color: #fff1f0; /* Nền đỏ nhạt */
+  border: 2px solid #ff4d4f; /* Viền đỏ */
+  animation: shake 0.5s cubic-bezier(.36,.07,.19,.97) both; /* Rung lắc */
+}
+
+/* Làm mờ bảng bên trong khi lỗi */
+.timetable-wrapper.error table {
+  opacity: 0.5;
+  filter: grayscale(100%);
+  pointer-events: none; /* Không cho copy/click khi đang lỗi */
+}
+
+/* --- LOG BÁO LỖI (CHỮ ĐỎ) --- */
+#error-log {
+    text-align: center;
+    color: #d63031;
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    min-height: 20px; /* Giữ chỗ để không bị giật layout */
+}
+
+/* --- BADGE TRẠNG THÁI (GÓC TRÊN) --- */
+.status-badge {
+  position: absolute;
+  top: -15px;
+  right: 20px;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 20;
+  transition: all 0.3s;
+}
+
+.status-badge.success {
+  background: linear-gradient(to right, #00b894, #27ae60);
+}
+
+.status-badge.fail {
+  background: linear-gradient(to right, #d63031, #c0392b);
+}
+
+/* --- ANIMATION RUNG LẮC --- */
+@keyframes shake {
+  10%, 90% { transform: translate3d(-1px, 0, 0); }
+  20%, 80% { transform: translate3d(2px, 0, 0); }
+  30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
+  40%, 60% { transform: translate3d(4px, 0, 0); }
+}
+
+/* --- TOAST NOTIFICATION STYLES (Thông báo nổi) --- */
+.toast-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
   display: flex;
   flex-direction: column;
+  gap: 10px;
+}
+
+.toast-msg {
+  min-width: 250px;
+  padding: 15px 20px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: slideInRight 0.3s ease-out forwards;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Màu sắc cho từng loại thông báo */
+.toast-msg.success {
+  background-color: #28a745; /* Màu xanh lá */
+  border-left: 5px solid #1e7e34;
+}
+
+.toast-msg.error {
+  background-color: #dc3545; /* Màu đỏ */
+  border-left: 5px solid #a71d2a;
+}
+
+.toast-msg.info {
+  background-color: #17a2b8; /* Màu xanh dương */
+  border-left: 5px solid #117a8b;
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.tag-item {
+  position: relative;
+  /* Chừa chỗ bên phải vừa đủ, không quá rộng */
+  padding: 8px 32px 8px 15px !important; 
+  margin: 5px;
+  background-color: #f0f2f5; 
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  box-sizing: border-box;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+
+/* Hiệu ứng khi di chuột vào cả thẻ */
+.tag-item:hover {
+  background-color: #e4e6eb;
+  border-color: #dcdcdc;
+}
+
+.tag-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis; 
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #333;
+  display: block;
+}
+
+/* Nút Xóa (Dấu X) */
+.tag-remove-btn {
+  position: absolute;
+  right: 5px; /* Sát lề phải */
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  
+  /* MẶC ĐỊNH: Màu xám nhạt, mờ đi */
+  color: #adb5bd; 
+  font-weight: bold;
+  font-size: 16px;
+  
+  width: 24px;
+  height: 24px;
+  display: flex;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  border-radius: 50%;
+  transition: all 0.2s;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* KHI HOVER VÀO DẤU X: Đổi màu đỏ */
+.tag-remove-btn:hover {
+  background-color: #ffcccc; /* Nền đỏ nhạt */
+  color: #d63031; /* Chữ đỏ đậm */
 }

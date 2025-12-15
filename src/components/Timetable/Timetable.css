@@ -1,0 +1,218 @@
+/* =========================================
+   1. LAYOUT CHÍNH (GRID SYSTEM)
+   ========================================= */
+.timetable {
+    display: grid;
+    /* Cột đầu (Ca) rộng 80px, 7 cột sau (Thứ) chia đều */
+    grid-template-columns: 80px repeat(7, 1fr); 
+    gap: 1px;
+    background-color: #e0e0e0; /* Màu đường kẻ (gap) */
+    border: 1px solid #e0e0e0;
+    margin-top: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Style chung cho tất cả các ô */
+.cell {
+    background-color: white;
+    padding: 4px; /* Giảm padding để có nhiều chỗ cho nội dung */
+    min-height: 100px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative; /* Quan trọng để định vị các thành phần con */
+    overflow: visible; /* Để cho phép nội dung hover tràn ra ngoài */
+}
+
+/* =========================================
+   2. HEADER & LABEL (THỨ / CA)
+   ========================================= */
+
+.header {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    min-height: 50px;
+    position: relative;
+    z-index: 1; /* Đảm bảo header nằm trên các element trôi nổi nếu có */
+}
+
+/* Wrapper cho text trong header để đảm bảo luôn nằm trên dấu X */
+.header-text {
+    position: relative;
+    z-index: 2; /* Cao hơn dấu X */
+}
+
+.shift-label {
+    background-color: #f8f9fa;
+    color: #333;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.corner {
+    background-color: #0056b3; 
+    color: white;
+    z-index: 3;
+}
+
+/* =========================================
+   3. LOGIC TƯƠNG TÁC (CLICK & CHẶN)
+   ========================================= */
+
+.header-clickable {
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s ease;
+}
+
+.header-clickable:hover {
+    background-color: #e2e6ea;
+    color: #0056b3;
+}
+
+.header.header-clickable:hover {
+    background-color: #004494; /* Xanh đậm hơn khi hover header */
+}
+
+/* Trạng thái BỊ CHẶN (Blocked Header) */
+.header-clickable.blocked {
+    background-color: #f0f0f0 !important;
+    color: #999 !important; /* Chữ xám mờ */
+}
+
+/* Ô nội dung khi bị chặn */
+.cell-disabled {
+    background-color: #f9f9f9 !important;
+    pointer-events: auto !important; /* Vẫn cho click để bỏ chặn */
+}
+
+/* Tương tác với ô nội dung (Interactive Cell) */
+.interactive-cell {
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.interactive-cell:hover {
+    background-color: #f0f8ff; /* AliceBlue */
+    box-shadow: inset 0 0 0 1px #82cfff; 
+}
+
+/* =========================================
+   4. DẤU "X" (VISUAL FIX)
+   ========================================= */
+
+/* Dấu X cho Header (Thứ/Ca) - Dạng Watermark */
+.x-mark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    font-size: 3rem; /* To hẳn lên làm nền */
+    font-weight: bold;
+    color: #ff0000;
+    
+    opacity: 0.15; /* Rất mờ để không làm rối chữ */
+    z-index: 0;    /* Nằm dưới cùng */
+    pointer-events: none;
+}
+
+/* Lớp phủ dấu X cho ô Cell bị chặn riêng lẻ */
+.cell-overlay-x {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    font-size: 3rem;
+    color: #ff4d4f;
+    opacity: 0.1; /* Mờ như watermark */
+    pointer-events: none;
+    z-index: 0; 
+}
+
+/* Block chứa thông tin lớp học */
+.class-block {
+    border-radius: 4px;
+    padding: 4px 6px; /* Padding nhỏ để tiết kiệm diện tích */
+    margin-bottom: 4px;
+    width: 100%;
+    box-sizing: border-box;
+
+    /* == QUAN TRỌNG: HIỂN THỊ FULL THÔNG TIN == */
+    height: auto;           /* Chiều cao tự giãn theo nội dung */
+    min-height: 40px;       /* Chiều cao tối thiểu */
+    white-space: normal;    /* Cho phép xuống dòng */
+    word-wrap: break-word;  /* Ngắt dòng nếu từ quá dài */
+    overflow: visible;      /* Không giấu nội dung tràn */
+    
+    /* Font chữ gọn gàng */
+    font-size: 12px;        /* Cỡ chữ nhỏ (khoảng 0.75rem) */
+    line-height: 1.3;       /* Khoảng cách dòng vừa phải */
+    text-align: left;
+    
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    border: 1px solid rgba(0,0,0,0.05); /* Viền mờ nhẹ */
+    
+    transition: background-color 0.1s ease; /* Chỉ transition màu nền */
+}
+
+/* == HIỆU ỨNG HOVER NHẸ NHÀNG (KHÔNG NHẢY) == */
+.class-block:hover {
+    /* Chỉ làm tối màu nền đi một chút để biết đang trỏ vào */
+    filter: brightness(0.95); 
+    
+    /* Không dùng transform/scale để tránh vỡ layout */
+    transform: none; 
+    z-index: 5; /* Nổi nhẹ lên trên nếu có xếp chồng */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+
+/* Màu sắc cho từng giai đoạn (Giữ nguyên) */
+.phase-1 {
+    background-color: #d1e7dd;
+    border-left: 3px solid #0f5132;
+    color: #0b3d26;
+}
+
+.phase-2 {
+    background-color: #fff3cd;
+    border-left: 3px solid #ffc107;
+    color: #664d03;
+}
+
+/* Tinh chỉnh các dòng text bên trong */
+.cls-name {
+    font-weight: 700;       /* Tên môn đậm */
+    display: block;
+    margin-bottom: 2px;
+}
+
+.cls-info, .cls-group {
+    display: block;         /* Xuống dòng cho từng thông tin */
+    font-size: 11px;        /* Thông tin phụ nhỏ hơn chút nữa */
+    opacity: 0.9;
+    margin-top: 1px;
+}
+
+.cls-info, .cls-group {
+    font-size: 0.75rem;
+    opacity: 0.9;
+    display: block;
+}
+.cell {
+    height: auto !important; /* Cho phép ô lịch cao lên nếu nhiều môn */
+    min-height: 100px;
+}

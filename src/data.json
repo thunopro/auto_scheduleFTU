@@ -1,0 +1,4720 @@
+[
+  {
+    "ma_mh": "EAB231",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 3",
+    "nhom": "EAB231(2526-2)GD1+2.31",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "1",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.01",
+    "so_tc": "3",
+    "so_luong": "150",
+    "con_lai": "123",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.02",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "9",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.03",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "4",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.04",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "9",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.05",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "10",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.06",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "10",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.07",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "10",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.08",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "10",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.09",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "10",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.10",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "5",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.11",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "10",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.12",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "10",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.13",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "10",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.14",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "10",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.15",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "9",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.16",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "9",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.17",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "10",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.18",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "10",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.19",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "10",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "EAB241",
+    "ten_mh": "Tiếng Anh học thuật và thương mại 4",
+    "nhom": "EAB241(2526-2)GD1+2.20",
+    "so_tc": "3",
+    "so_luong": "10",
+    "con_lai": "8",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP111",
+    "ten_mh": "Tiếng Anh chuyên ngành 1 (Tiếng Anh thương mại nâng cao)",
+    "nhom": "ESP111(2526-2)GD1+2.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP111",
+    "ten_mh": "Tiếng Anh chuyên ngành 1 (Tiếng Anh thương mại nâng cao)",
+    "nhom": "ESP111(2526-2)GD1+2.03",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "18",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP111",
+    "ten_mh": "Tiếng Anh chuyên ngành 1 (Tiếng Anh thương mại nâng cao)",
+    "nhom": "ESP111(2526-2)GD1+2.04",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "19",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP111",
+    "ten_mh": "Tiếng Anh chuyên ngành 1 (Tiếng Anh thương mại nâng cao)",
+    "nhom": "ESP111(2526-2)GD1+2.05",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP111",
+    "ten_mh": "Tiếng Anh chuyên ngành 1 (Tiếng Anh thương mại nâng cao)",
+    "nhom": "ESP111(2526-2)GD1+2.06",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP111",
+    "ten_mh": "Tiếng Anh chuyên ngành 1 (Tiếng Anh thương mại nâng cao)",
+    "nhom": "ESP111(2526-2)GD1+2.08",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP111",
+    "ten_mh": "Tiếng Anh chuyên ngành 1 (Tiếng Anh thương mại nâng cao)",
+    "nhom": "ESP111(2526-2)GD1+2.10",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP111",
+    "ten_mh": "Tiếng Anh chuyên ngành 1 (Tiếng Anh thương mại nâng cao)",
+    "nhom": "ESP111(2526-2)GD1+2.11",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP111",
+    "ten_mh": "Tiếng Anh chuyên ngành 1 (Tiếng Anh thương mại nâng cao)",
+    "nhom": "ESP111(2526-2)GD1+2.16",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP111",
+    "ten_mh": "Tiếng Anh chuyên ngành 1 (Tiếng Anh thương mại nâng cao)",
+    "nhom": "ESP111(2526-2)GD1+2.19",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP111",
+    "ten_mh": "Tiếng Anh chuyên ngành 1 (Tiếng Anh thương mại nâng cao)",
+    "nhom": "ESP111(2526-2)GD1+2.20",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP111",
+    "ten_mh": "Tiếng Anh chuyên ngành 1 (Tiếng Anh thương mại nâng cao)",
+    "nhom": "ESP111(2526-2)GD1+2.9",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "56",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1.02",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "58",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1.03",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "58",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1.04",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "57",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1.05",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "57",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1.06",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "57",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1.07",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "60",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1.08",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "58",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1.09",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "58",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1.10",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "55",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1.11",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "60",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.24",
+    "so_tc": "3",
+    "so_luong": "73",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.25",
+    "so_tc": "3",
+    "so_luong": "66",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.26",
+    "so_tc": "3",
+    "so_luong": "66",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.27",
+    "so_tc": "3",
+    "so_luong": "68",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.28",
+    "so_tc": "3",
+    "so_luong": "71",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.29",
+    "so_tc": "3",
+    "so_luong": "66",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.30",
+    "so_tc": "3",
+    "so_luong": "67",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.31",
+    "so_tc": "3",
+    "so_luong": "65",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.32",
+    "so_tc": "3",
+    "so_luong": "50",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.33",
+    "so_tc": "3",
+    "so_luong": "35",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.34",
+    "so_tc": "3",
+    "so_luong": "73",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.35",
+    "so_tc": "3",
+    "so_luong": "105",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.36",
+    "so_tc": "3",
+    "so_luong": "45",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.37",
+    "so_tc": "3",
+    "so_luong": "44",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD1+2.38",
+    "so_tc": "3",
+    "so_luong": "44",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD2.12",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "60",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD2.13",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "59",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD2.14",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "60",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD2.15",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "60",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD2.16",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "60",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD2.17",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "60",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD2.18",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "60",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD2.19",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "60",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD2.20",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "58",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD2.21",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "58",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD2.22",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "60",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP121",
+    "ten_mh": "Tiếng Anh chuyên ngành 2 (Giao tiếp kinh doanh)",
+    "nhom": "ESP121(2526-2)GD2.23",
+    "so_tc": "3",
+    "so_luong": "60",
+    "con_lai": "60",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP231",
+    "ten_mh": "Tiếng Anh chuyên ngành 3 (Kinh tế và Kinh doanh Quốc tế)",
+    "nhom": "ESP231(2526-2)GD2.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "81",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP232",
+    "ten_mh": "Tiếng Anh chuyên ngành 3 (Quản trị kinh doanh)",
+    "nhom": "ESP232(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "7",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP233",
+    "ten_mh": "Tiếng Anh chuyên ngành 3 (Tài chính ngân Hàng)",
+    "nhom": "ESP233(2526-2)GD2.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "85",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP234",
+    "ten_mh": "Tiếng Anh chuyên ngành 3 (Kế toán- Kiểm toán)",
+    "nhom": "ESP234(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "99",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP236",
+    "ten_mh": "Tiếng Anh chuyên ngành 3 (Quản trị khách sạn)",
+    "nhom": "ESP236(2526-2)GD2.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "19",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP341",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Thư tín thương mại)",
+    "nhom": "ESP341(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "97",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP341",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Thư tín thương mại)",
+    "nhom": "ESP341(2526-2)GD1.02",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "99",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP341",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Thư tín thương mại)",
+    "nhom": "ESP341(2526-2)GD1.03",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "97",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP341",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Thư tín thương mại)",
+    "nhom": "ESP341(2526-2)GD1.04",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP341",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Thư tín thương mại)",
+    "nhom": "ESP341(2526-2)GD2.05",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "99",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP341",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Thư tín thương mại)",
+    "nhom": "ESP341(2526-2)GD2.06",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP341",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Thư tín thương mại)",
+    "nhom": "ESP341(2526-2)GD2.07",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP341",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Thư tín thương mại)",
+    "nhom": "ESP341(2526-2)GD2.08",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "99",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP341",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Thư tín thương mại)",
+    "nhom": "ESP341(2526-2)GD2.09",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP341",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Thư tín thương mại)",
+    "nhom": "ESP341(2526-2)GD2.10",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP342",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Hợp đồng)",
+    "nhom": "ESP342(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP342",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Hợp đồng)",
+    "nhom": "ESP342(2526-2)GD1.02",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "97",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP342",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Hợp đồng)",
+    "nhom": "ESP342(2526-2)GD1.03",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "99",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP342",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Hợp đồng)",
+    "nhom": "ESP342(2526-2)GD1.04",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "97",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP342",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Hợp đồng)",
+    "nhom": "ESP342(2526-2)GD1.05",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "98",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP342",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Hợp đồng)",
+    "nhom": "ESP342(2526-2)GD2.06",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "98",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP342",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Hợp đồng)",
+    "nhom": "ESP342(2526-2)GD2.07",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP342",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Hợp đồng)",
+    "nhom": "ESP342(2526-2)GD2.08",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP342",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Hợp đồng)",
+    "nhom": "ESP342(2526-2)GD2.09",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "96",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP342",
+    "ten_mh": "Tiếng Anh chuyên ngành 4 (Hợp đồng)",
+    "nhom": "ESP342(2526-2)GD2.10",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "98",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD1.02",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD1.03",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "99",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD1.04",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD1.05",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD1.06",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD1.07",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD1.08",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD1.09",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD1.10",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD2.11",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD2.12",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD2.13",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "99",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD2.14",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD2.15",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD2.16",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "99",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD2.17",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "99",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD2.18",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD2.19",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "ESP451",
+    "ten_mh": "Tiếng Anh chuyên ngành 5 (Diễn thuyết trước công chúng)",
+    "nhom": "ESP451(2526-2)GD2.20",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "97",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC2",
+    "ten_mh": "Giáo dục thể chất 2",
+    "nhom": "GDTC2(2526-2)GD1.01",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "149",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC2",
+    "ten_mh": "Giáo dục thể chất 2",
+    "nhom": "GDTC2(2526-2)GD1.02",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "148",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC2",
+    "ten_mh": "Giáo dục thể chất 2",
+    "nhom": "GDTC2(2526-2)GD1.03",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "149",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC2",
+    "ten_mh": "Giáo dục thể chất 2",
+    "nhom": "GDTC2(2526-2)GD1.04",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "148",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC2",
+    "ten_mh": "Giáo dục thể chất 2",
+    "nhom": "GDTC2(2526-2)GD1.05",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "149",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC2",
+    "ten_mh": "Giáo dục thể chất 2",
+    "nhom": "GDTC2(2526-2)GD1.06",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "150",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC2",
+    "ten_mh": "Giáo dục thể chất 2",
+    "nhom": "GDTC2(2526-2)GD1.07-karate",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "138",
+    "lich_hoc": [
+      {
+        "thu": 7,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 7,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC2",
+    "ten_mh": "Giáo dục thể chất 2",
+    "nhom": "GDTC2(2526-2)GD1.08-bongban",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "140",
+    "lich_hoc": [
+      {
+        "thu": 7,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 7,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC3",
+    "ten_mh": "Giáo dục thể chất 3",
+    "nhom": "GDTC3(2526-2)GD1.01-Caulong",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "140",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC3",
+    "ten_mh": "Giáo dục thể chất 3",
+    "nhom": "GDTC3(2526-2)GD1.02-Caulong",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "141",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC3",
+    "ten_mh": "Giáo dục thể chất 3",
+    "nhom": "GDTC3(2526-2)GD1.03-Caulong",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "149",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC3",
+    "ten_mh": "Giáo dục thể chất 3",
+    "nhom": "GDTC3(2526-2)GD1.04-Caulong",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "142",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC3",
+    "ten_mh": "Giáo dục thể chất 3",
+    "nhom": "GDTC3(2526-2)GD1.05-Boi",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "137",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "GDTC3",
+    "ten_mh": "Giáo dục thể chất 3",
+    "nhom": "GDTC3(2526-2)GD2.06-Boi",
+    "so_tc": "2",
+    "so_luong": "150",
+    "con_lai": "139",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "KET301",
+    "ten_mh": "Kế toán tài chính",
+    "nhom": "KET301(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "10",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "KET301",
+    "ten_mh": "Kế toán tài chính",
+    "nhom": "KET301(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "17",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "KET307",
+    "ten_mh": "Quản trị tài chính",
+    "nhom": "KET307(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "19",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "KET310",
+    "ten_mh": "Kế toán quản trị",
+    "nhom": "KET310(2526-2)GD2.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "13",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "KTE309",
+    "ten_mh": "Kinh tế lượng",
+    "nhom": "KTE309(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "97",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "KTE309",
+    "ten_mh": "Kinh tế lượng",
+    "nhom": "KTE309(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "MKT401",
+    "ten_mh": "Marketing quốc tế",
+    "nhom": "MKT401(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "7",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "MKT401",
+    "ten_mh": "Marketing quốc tế",
+    "nhom": "MKT401(2526-2)GD1.02",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "15",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "MKT401",
+    "ten_mh": "Marketing quốc tế",
+    "nhom": "MKT401(2526-2)GD1.03",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "18",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "MKT401",
+    "ten_mh": "Marketing quốc tế",
+    "nhom": "MKT401(2526-2)GD2.04",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "17",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "MKT401",
+    "ten_mh": "Marketing quốc tế",
+    "nhom": "MKT401(2526-2)GD2.05",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "16",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "PLU401",
+    "ten_mh": "Pháp luật doanh nghiệp",
+    "nhom": "PLU401(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "97",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "PLU401",
+    "ten_mh": "Pháp luật doanh nghiệp",
+    "nhom": "PLU401(2526-2)GD2.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "PLU401",
+    "ten_mh": "Pháp luật doanh nghiệp",
+    "nhom": "PLU401(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "96",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "PLU410",
+    "ten_mh": "Pháp luật kinh doanh quốc tế",
+    "nhom": "PLU410(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "95",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "PLU410",
+    "ten_mh": "Pháp luật kinh doanh quốc tế",
+    "nhom": "PLU410(2526-2)GD1.03",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "94",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "PLU410",
+    "ten_mh": "Pháp luật kinh doanh quốc tế",
+    "nhom": "PLU410(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "96",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR201",
+    "ten_mh": "Hệ thống thông tin quản lý",
+    "nhom": "QTR201(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "13",
+    "lich_hoc": 
+    [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR201",
+    "ten_mh": "Hệ thống thông tin quản lý",
+    "nhom": "QTR201(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "19",
+    "lich_hoc": 
+    [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR203",
+    "ten_mh": "Kỹ năng lãnh đạo",
+    "nhom": "QTR203(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "91",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR203",
+    "ten_mh": "Kỹ năng lãnh đạo",
+    "nhom": "QTR203(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "98",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR206",
+    "ten_mh": "Quản trị tài chính cá nhân",
+    "nhom": "QTR206(2526-2)GD2.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR303",
+    "ten_mh": "Quản trị học",
+    "nhom": "QTR303(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "19",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR303",
+    "ten_mh": "Quản trị học",
+    "nhom": "QTR303(2526-2)GD1+2.01",
+    "so_tc": "3",
+    "so_luong": "96",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR303",
+    "ten_mh": "Quản trị học",
+    "nhom": "QTR303(2526-2)GD1+2.02",
+    "so_tc": "3",
+    "so_luong": "63",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR303",
+    "ten_mh": "Quản trị học",
+    "nhom": "QTR303(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "18",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR309",
+    "ten_mh": "Khởi sự kinh doanh",
+    "nhom": "QTR309(2526-2)GD2.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "94",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR311",
+    "ten_mh": "Phân tích dữ liệu",
+    "nhom": "QTR311(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "91",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR312",
+    "ten_mh": "Quản trị chiến lược",
+    "nhom": "QTR312(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "96",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR312",
+    "ten_mh": "Quản trị chiến lược",
+    "nhom": "QTR312(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "99",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR401",
+    "ten_mh": "Quản trị và kinh doanh quốc tế",
+    "nhom": "QTR401(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "97",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR403",
+    "ten_mh": "Quản trị nguồn nhân lực",
+    "nhom": "QTR403(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "12",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR403",
+    "ten_mh": "Quản trị nguồn nhân lực",
+    "nhom": "QTR403(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "18",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR407",
+    "ten_mh": "Quản trị dự án",
+    "nhom": "QTR407(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "92",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR407",
+    "ten_mh": "Quản trị dự án",
+    "nhom": "QTR407(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "99",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR410",
+    "ten_mh": "Quản trị tác nghiệp",
+    "nhom": "QTR410(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "16",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR410",
+    "ten_mh": "Quản trị tác nghiệp",
+    "nhom": "QTR410(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "16",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR413",
+    "ten_mh": "Quản trị tài chính nâng cao",
+    "nhom": "QTR413(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "94",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR420",
+    "ten_mh": "Quản trị sự kiện",
+    "nhom": "QTR420(2526-2)GD2.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "94",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR426",
+    "ten_mh": "Quản trị quan hệ công chúng",
+    "nhom": "QTR426(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR428",
+    "ten_mh": "Quản trị truyền thông đa phương tiện",
+    "nhom": "QTR428(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "95",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "QTR501",
+    "ten_mh": "Thực tập giữa khóa",
+    "nhom": "QTR501(TTGK_Dot01)_QTKD",
+    "so_tc": "3",
+    "so_luong": "1000",
+    "con_lai": "1000",
+    "lich_hoc": []
+  },
+  {
+    "ma_mh": "QTR501",
+    "ten_mh": "Thực tập giữa khóa",
+    "nhom": "QTR501(TTGK_Dot02)_QTKD",
+    "so_tc": "3",
+    "so_luong": "1000",
+    "con_lai": "999",
+    "lich_hoc": []
+  },
+  {
+    "ma_mh": "TCH412",
+    "ten_mh": "Thanh toán quốc tế",
+    "nhom": "TCH412(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "94",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TCH412",
+    "ten_mh": "Thanh toán quốc tế",
+    "nhom": "TCH412(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "94",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TIN313",
+    "ten_mh": "Cơ sở dữ liệu",
+    "nhom": "TIN313(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TIN313",
+    "ten_mh": "Cơ sở dữ liệu",
+    "nhom": "TIN313(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TIN314",
+    "ten_mh": "Lập trình cho phân tích dữ liệu và tính toán khoa học",
+    "nhom": "TIN314(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA302",
+    "ten_mh": "Giao dịch thương mại quốc tế",
+    "nhom": "TMA302(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "18",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA302",
+    "ten_mh": "Giao dịch thương mại quốc tế",
+    "nhom": "TMA302(2526-2)GD1.02",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "18",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA302",
+    "ten_mh": "Giao dịch thương mại quốc tế",
+    "nhom": "TMA302(2526-2)GD1.03",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA302",
+    "ten_mh": "Giao dịch thương mại quốc tế",
+    "nhom": "TMA302(2526-2)GD2.04",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "19",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA302",
+    "ten_mh": "Giao dịch thương mại quốc tế",
+    "nhom": "TMA302(2526-2)GD2.05",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "19",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA302",
+    "ten_mh": "Giao dịch thương mại quốc tế",
+    "nhom": "TMA302(2526-2)GD2.06",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "18",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA305",
+    "ten_mh": "Logistics và vận tải quốc tế",
+    "nhom": "TMA305(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "98",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA305",
+    "ten_mh": "Logistics và vận tải quốc tế",
+    "nhom": "TMA305(2526-2)GD1.02",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "94",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA305",
+    "ten_mh": "Logistics và vận tải quốc tế",
+    "nhom": "TMA305(2526-2)GD1.03",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "87",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA305",
+    "ten_mh": "Logistics và vận tải quốc tế",
+    "nhom": "TMA305(2526-2)GD1.04",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "98",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA305",
+    "ten_mh": "Logistics và vận tải quốc tế",
+    "nhom": "TMA305(2526-2)GD1.05",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "82",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA305",
+    "ten_mh": "Logistics và vận tải quốc tế",
+    "nhom": "TMA305(2526-2)GD2.06",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA305",
+    "ten_mh": "Logistics và vận tải quốc tế",
+    "nhom": "TMA305(2526-2)GD2.07",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "99",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA305",
+    "ten_mh": "Logistics và vận tải quốc tế",
+    "nhom": "TMA305(2526-2)GD2.08",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "100",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA305",
+    "ten_mh": "Logistics và vận tải quốc tế",
+    "nhom": "TMA305(2526-2)GD2.09",
+    "so_tc": "3",
+    "so_luong": "100",
+    "con_lai": "97",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TMA306",
+    "ten_mh": "Thương mại điện tử",
+    "nhom": "TMA306(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "4",
+    "lich_hoc": []
+  },
+  {
+    "ma_mh": "TMA306",
+    "ten_mh": "Thương mại điện tử",
+    "nhom": "TMA306(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "12",
+    "lich_hoc": []
+  },
+  {
+    "ma_mh": "TOA201",
+    "ten_mh": "Lý thuyết xác suất và thống kê toán",
+    "nhom": "TOA201(2526-2)GD1+2.01",
+    "so_tc": "3",
+    "so_luong": "124",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TOA201",
+    "ten_mh": "Lý thuyết xác suất và thống kê toán",
+    "nhom": "TOA201(2526-2)GD1+2.02",
+    "so_tc": "3",
+    "so_luong": "110",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TOA201",
+    "ten_mh": "Lý thuyết xác suất và thống kê toán",
+    "nhom": "TOA201(2526-2)GD1+2.03",
+    "so_tc": "3",
+    "so_luong": "106",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TOA201",
+    "ten_mh": "Lý thuyết xác suất và thống kê toán",
+    "nhom": "TOA201(2526-2)GD1+2.04",
+    "so_tc": "3",
+    "so_luong": "98",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TOA201",
+    "ten_mh": "Lý thuyết xác suất và thống kê toán",
+    "nhom": "TOA201(2526-2)GD1+2.05",
+    "so_tc": "3",
+    "so_luong": "70",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TOA201",
+    "ten_mh": "Lý thuyết xác suất và thống kê toán",
+    "nhom": "TOA201(2526-2)GD1+2.06",
+    "so_tc": "3",
+    "so_luong": "98",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TOA201",
+    "ten_mh": "Lý thuyết xác suất và thống kê toán",
+    "nhom": "TOA201(2526-2)GD1+2.07",
+    "so_tc": "3",
+    "so_luong": "92",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TOA201",
+    "ten_mh": "Lý thuyết xác suất và thống kê toán",
+    "nhom": "TOA201(2526-2)GD1+2.08",
+    "so_tc": "3",
+    "so_luong": "122",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TOA201",
+    "ten_mh": "Lý thuyết xác suất và thống kê toán",
+    "nhom": "TOA201(2526-2)GD1+2.09",
+    "so_tc": "3",
+    "so_luong": "78",
+    "con_lai": "0",
+    "lich_hoc": [
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 6,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TOA302",
+    "ten_mh": "Nguyên lý thống kê và thống kê doanh nghiệp",
+    "nhom": "TOA302(2526-2)GD1.01",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "17",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TOA302",
+    "ten_mh": "Nguyên lý thống kê và thống kê doanh nghiệp",
+    "nhom": "TOA302(2526-2)GD2.02",
+    "so_tc": "3",
+    "so_luong": "20",
+    "con_lai": "19",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      },
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI104",
+    "ten_mh": "Tư tưởng Hồ Chí Minh",
+    "nhom": "TRI104(2526-2)GD1.01",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI104",
+    "ten_mh": "Tư tưởng Hồ Chí Minh",
+    "nhom": "TRI104(2526-2)GD1.02",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI104",
+    "ten_mh": "Tư tưởng Hồ Chí Minh",
+    "nhom": "TRI104(2526-2)GD1.03",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI104",
+    "ten_mh": "Tư tưởng Hồ Chí Minh",
+    "nhom": "TRI104(2526-2)GD1.04",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI104",
+    "ten_mh": "Tư tưởng Hồ Chí Minh",
+    "nhom": "TRI104(2526-2)GD1.05",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI104",
+    "ten_mh": "Tư tưởng Hồ Chí Minh",
+    "nhom": "TRI104(2526-2)GD2.06",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI104",
+    "ten_mh": "Tư tưởng Hồ Chí Minh",
+    "nhom": "TRI104(2526-2)GD2.07",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 6,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI104",
+    "ten_mh": "Tư tưởng Hồ Chí Minh",
+    "nhom": "TRI104(2526-2)GD2.08",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "19",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI104",
+    "ten_mh": "Tư tưởng Hồ Chí Minh",
+    "nhom": "TRI104(2526-2)GD2.09",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 5,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI104",
+    "ten_mh": "Tư tưởng Hồ Chí Minh",
+    "nhom": "TRI104(2526-2)GD2.10",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 5,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI117",
+    "ten_mh": "Lịch sử Đảng Cộng sản Việt Nam",
+    "nhom": "TRI117(2526-2)GD1.01",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "19",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI117",
+    "ten_mh": "Lịch sử Đảng Cộng sản Việt Nam",
+    "nhom": "TRI117(2526-2)GD1.02",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "19",
+    "lich_hoc": [
+      {
+        "thu": 6,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI117",
+    "ten_mh": "Lịch sử Đảng Cộng sản Việt Nam",
+    "nhom": "TRI117(2526-2)GD1.03",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI117",
+    "ten_mh": "Lịch sử Đảng Cộng sản Việt Nam",
+    "nhom": "TRI117(2526-2)GD1.04",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 6,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 1"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI117",
+    "ten_mh": "Lịch sử Đảng Cộng sản Việt Nam",
+    "nhom": "TRI117(2526-2)GD2.05",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 1",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI117",
+    "ten_mh": "Lịch sử Đảng Cộng sản Việt Nam",
+    "nhom": "TRI117(2526-2)GD2.06",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 5,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI117",
+    "ten_mh": "Lịch sử Đảng Cộng sản Việt Nam",
+    "nhom": "TRI117(2526-2)GD2.07",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "19",
+    "lich_hoc": [
+      {
+        "thu": 2,
+        "ca": "Ca 3",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI117",
+    "ten_mh": "Lịch sử Đảng Cộng sản Việt Nam",
+    "nhom": "TRI117(2526-2)GD2.08",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 4,
+        "ca": "Ca 4",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  },
+  {
+    "ma_mh": "TRI117",
+    "ten_mh": "Lịch sử Đảng Cộng sản Việt Nam",
+    "nhom": "TRI117(2526-2)GD2.09",
+    "so_tc": "2",
+    "so_luong": "20",
+    "con_lai": "20",
+    "lich_hoc": [
+      {
+        "thu": 3,
+        "ca": "Ca 2",
+        "giai_doan": "Giai đoạn 2"
+      }
+    ]
+  }
+]

@@ -1,0 +1,150 @@
+/* Container bên ngoài: Căn giữa và tạo hiệu ứng bay nhẹ */
+.selector-box {
+  position: relative;
+  margin: 0 auto 30px auto; /* Căn giữa */
+  max-width: 700px; /* Giới hạn chiều rộng cho đẹp */
+  z-index: 10;
+}
+
+/* INPUT CHÍNH: Hiệu ứng kính băng */
+.search-input {
+  width: 100%;
+  padding: 18px 60px 18px 30px; /* Padding phải rộng để chứa icon */
+  font-size: 18px;
+  font-weight: 600;
+  color: #2d3436;
+  font-family: 'Nunito', sans-serif;
+  
+  /* GLASSMORPHISM - Kính mờ */
+  background: rgba(255, 255, 255, 0.25); /* Trong suốt */
+  backdrop-filter: blur(15px); /* Làm mờ nền đằng sau */
+  -webkit-backdrop-filter: blur(15px);
+  
+  /* Viền trắng mờ tạo cảm giác 3D */
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 60px; /* Bo tròn viên thuốc */
+  
+  /* Bóng đổ nhẹ */
+  box-shadow: 
+    0 8px 32px 0 rgba(31, 38, 135, 0.1),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.2); /* Inner shadow để tạo độ dày kính */
+  
+  outline: none;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Placeholder màu đậm hơn chút */
+.search-input::placeholder {
+  color: #636e72;
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* --- TRẠNG THÁI HOVER (LƯỚT CHUỘT) --- */
+.search-input:hover {
+  background: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+  transform: translateY(-2px); /* Bay lên nhẹ */
+}
+
+/* --- TRẠNG THÁI FOCUS (BẤM VÀO) - QUAN TRỌNG NHẤT --- */
+.search-input:focus {
+  background: rgba(255, 255, 255, 0.95); /* Trắng rõ hơn để dễ đọc */
+  border-color: #00cec9; /* Màu xanh băng */
+  color: #000;
+  
+  /* Hiệu ứng phát sáng Neon băng giá */
+  box-shadow: 
+    0 10px 40px rgba(0, 206, 201, 0.3), /* Glow rộng */
+    0 0 0 4px rgba(0, 206, 201, 0.1);   /* Viền glow sát */
+    
+  width: 100%; /* Giữ nguyên độ rộng */
+}
+
+/* --- ICON KÍNH LÚP --- */
+.search-icon-wrapper {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 45px;
+  height: 45px;
+  background: linear-gradient(135deg, #0984e3, #00cec9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  box-shadow: 0 4px 15px rgba(9, 132, 227, 0.4);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  pointer-events: none; /* Để bấm xuyên qua vào input cũng được */
+}
+
+/* Khi input focus thì icon xoay nhẹ */
+.search-input:focus + .search-icon-wrapper {
+  transform: translateY(-50%) rotate(90deg) scale(1.1);
+}
+
+/* --- DANH SÁCH GỢI Ý (ĐẸP HƠN) --- */
+.suggestions {
+  position: absolute;
+  top: 120%; /* Cách xa input một chút */
+  left: 10px; right: 10px; /* Thụt vào trong so với input */
+  max-height: 350px;
+  overflow-y: auto;
+  
+  /* Glassmorphism đục hơn */
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(20px);
+  
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+  z-index: 100;
+  border: 1px solid rgba(255,255,255,0.8);
+  
+  /* Animation hiện ra */
+  animation: slideDown 0.3s ease-out;
+  transform-origin: top center;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.suggestion-item {
+  padding: 15px 25px;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  color: #555;
+}
+
+/* Icon nhỏ bên cạnh gợi ý */
+.suggestion-item::before {
+  content: '📚'; /* Icon sách vở */
+  margin-right: 10px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.suggestion-item:last-child { border-bottom: none; }
+
+.suggestion-item:hover {
+  background: linear-gradient(90deg, #e3f9e5 0%, #ffffff 100%); /* Hiệu ứng quét ngang */
+  color: #00b894;
+  padding-left: 35px; /* Dịch chuyển chữ sang phải */
+}
+
+/* Scrollbar đẹp cho list */
+.suggestions::-webkit-scrollbar { width: 6px; }
+.suggestions::-webkit-scrollbar-thumb {
+  background: #dfe6e9;
+  border-radius: 10px;
+}
+.suggestions::-webkit-scrollbar-thumb:hover { background: #b2bec3; }
